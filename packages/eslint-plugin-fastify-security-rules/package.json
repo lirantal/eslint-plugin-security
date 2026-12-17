@@ -64,7 +64,7 @@
     "jest": "30.5.2",
     "open-cli": "^9.0.0",
     "prettier-standard": "16.4.1",
-    "semantic-release": "25.0.9"
+    "semantic-release": "26.0.1"
   },
   "jest": {
     "testEnvironment": "node",
